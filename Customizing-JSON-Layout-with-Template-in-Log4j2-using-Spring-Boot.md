@@ -49,7 +49,7 @@ Create a **_log4j2-spring.xml_** file in the **_src/main/resources_** directory 
         <RollingFile
                 name="JSONLogFileAppender"
                 fileName="${LOG_DIR}/mwi.collection.service.log"
-                filePattern="${LOG_DIR}/collection.service.%d{dd-MMM}.log.gz"
+                filePattern="${LOG_DIR}/pushnotification.service.%d{dd-MMM}.log.gz"
                 ignoreExceptions="false">
             <JsonTemplateLayout eventTemplateUri="classpath:MwiEcsLayout.json">
                 <EventTemplateAdditionalField key="cloud.project.name" value ="${spring:info.application.name}" />
@@ -68,7 +68,7 @@ Create a **_log4j2-spring.xml_** file in the **_src/main/resources_** directory 
         </Console>
     </Appenders>
     <Loggers>
-        <Logger name="com.collection.service" level="info" additivity="false">
+        <Logger name="com.example.pushnotification" level="info" additivity="false">
             <AppenderRef ref="ConsoleJSONAppender" />
             <AppenderRef ref="JSONLogFileAppender"/>
         </Logger>
@@ -149,7 +149,7 @@ Run your Spring Boot application using your preferred method (e.g., mvn spring-b
 ## 📊 Sample example
 
 ```json
-{"@timestamp":"2025-02-27T12:55:05.771Z","ecs.version":"1.2.0","eai":"3541247","log.level":"INFO","message":"Test Message","process.thread.name":"http-nio-8080-exec-3","process.pid":35,"log.logger":"com.collection.service.controller.MwiCollectionController","spanId":"ed765d50c6bec0ea","traceId":"67c060a9c6923c63ed765d50c6bec0ea","cloud.project.name":"Collection Service"}
+{"@timestamp":"2025-02-27T12:55:05.771Z","ecs.version":"1.2.0","eai":"3541247","log.level":"INFO","message":"Test Message","process.thread.name":"http-nio-8080-exec-3","process.pid":35,"log.logger":"com.example.pushnotification.controller.PushNotifictionController","spanId":"ed765d50c6bec0ea","traceId":"67c060a9c6923c63ed765d50c6bec0ea","cloud.project.name":"Pushnotification Service"}
 ```
 
 > [!IMPORTANT]
