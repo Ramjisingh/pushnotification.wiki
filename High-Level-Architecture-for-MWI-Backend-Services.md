@@ -1,6 +1,5 @@
-> ![alt](url)
-Mobile Worker Incab Backend Services Project
 
+Mobile Worker Incab Backend Services Project
 ## 🧩 OVERVIEW
  ## ⚙️ PURPOSE OF THE SYSTEM
 MWI application is used for Collection (Pick up) and Deliveries (Consignments) of goods in Italy. Delivery is done from TNT depot to customer location whereas Pickup is done from Customer locations to TNT Depot. 
