@@ -49,6 +49,15 @@ Key Functionalities:
 Topic Names:
 •	mwi.device.regi
 
+## 🧩 IBIS INTEGRATION SERVICE
+This is an integration microservice with the legacy IBIS system which listens the inbound requests event from Azure event-hub and processes the enriched request to IBIS system. It also stores the inbound processing failed message in azure cosmos DB. [Repository link](https://github.com/FedEx/eai-3541247-mwi-ibis-integration-service)
+Key Functionalities:
+•	Listening to events from Event Hub.
+•	Enriching JSON requests into IBIS-compatible XML format.
+•	Processing requests to IBM MQ (Inbound Queue) for legacy system processing.
+•	Save the inbound processed failed messages in cosmos DB.
+•	Captures logs and operational metrics to support monitoring, troubleshooting, and performance optimization.
+
 
 
 ## ⚙️ Dependencies
