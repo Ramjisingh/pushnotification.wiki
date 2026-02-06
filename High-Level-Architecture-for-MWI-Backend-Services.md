@@ -21,7 +21,7 @@ To develop backend services to replace Broadbeam interface between application/d
 
 
 ## 🧩 API GATEWAY SERVICE
-An API Gateway service is custom microservice created using Spring Cloud Gateway built on Spring WebFlux. It provides a single-entry point for routing requests to multiple backend services, much like Kong or NGINX, but tightly integrated into the Spring ecosystem suitable for handling tasks like monitoring and forwarding/routing traffic to the right microservice/backend-services. [Repository link](https://github.com/FedEx/eai-3541247-mwi-api-gateway-service)
+An API Gateway service is custom microservice created using Spring Cloud Gateway built on Spring WebFlux. It provides a single-entry point for routing requests to multiple backend services, much like Kong or NGINX, but tightly integrated into the Spring ecosystem suitable for handling tasks like monitoring and forwarding/routing traffic to the right microservice/backend-services. 
 ## 🧩 DELIVERY SERVICE
 The Delivery microservice provides endpoints to handle inbound requests from devices for device registration, device login, load scan, and the management of deliveries (consignments) of goods in Italy. It acts as the central service for processing delivery-related events and ensuring secure, reliable communication between devices and backend systems.
 Key Functionalities:
@@ -31,7 +31,7 @@ Key Functionalities:
 •	Logging and metrics collection: Captures logs and operational metrics to support monitoring, troubleshooting, and performance optimization.
 
 ## 🧩 COLLECTION SERVICE
-Like the Delivery microservice, the Collection microservice provides endpoints to handle inbound requests from devices for managing the collection of goods consignments in Italy. It serves as the central service for processing collection-related events and ensures secure, reliable communication between devices and backend systems.  [Repository link](https://github.com/FedEx/eai-3541247-mwi-collection-service)
+Like the Delivery microservice, the Collection microservice provides endpoints to handle inbound requests from devices for managing the collection of goods consignments in Italy. It serves as the central service for processing collection-related events and ensures secure, reliable communication between devices and backend systems.
 Key Functionalities:
 •	Receiving JSON messages from devices: Handles inbound collection-related events and requests in JSON format.
 •	Data enrichment: Enhances incoming messages with metadata required for integration with IBIS.
